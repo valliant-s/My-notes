@@ -1,0 +1,36 @@
+###
+改革开放 40 多年以来，中国政府对高等教育越来越重视，高等教育已经进入稳步发展阶段。高校学生总数已接近 4,700 万人，位居世界第一。随着我国经济的快速发展，人民生活水平不断提高，越来越多的人渴望接受高等教育。
+我国高校的数量和学科专业持续增加，招生人数逐年上升，教学质量也在不断改进，为更多年轻人创造了接受高等教育的机会。
+
+###
+With Revolution of Openin 40 years ago, Chinese government attach increasing importance on high education, and the high education has come into time of steady development. The sums of
+college students has attached 4700 millions as the first place in the world. With the domestic rapid development, people's living level is improving steadily and an increasing number 
+of people are desired to accept the high education. The number of domestic university and majoys are rising, simultaneously, the number of accepting students increasing, the educational
+quality improving steadily, creating the oppotunities to accept high education for more young people.
+
+###  逐处错误标注
+1. `With Revolution of Openin`：拼写错误，正确表达为 the reform and opening-up；`Openin` 少字母
+2. `attach`：主语 government 单数，应为 attaches
+3. `on`：固定搭配 attach importance to，不用 on
+4. `high education`：标准说法 higher education
+5. `the sums of`：表示总数用 the total number of
+6. `has attached 4700 millions`：用词 + 数字错误，attached 语义不对；4700 万是 47 million，不是 4700 millions
+7. `domestic rapid development`：搭配生硬，应为 the rapid development of China's economy
+8. `people's living level`：常用 living standards（复数）
+9. `are desired`：被动错误，people desire…
+10. `domestic university`：复数 universities；`majoys` 拼写错误 majors
+11. `simultaneously` 连接两个独立句，逗号拼接错误；`the number of accepting students` 表达不当，招生人数是 the number of enrollments
+12. `the educational quality improving steadily`：缺少谓语
+13. `oppotunities`：拼写错误 opportunities；`to accept` 改为 for 更合适
+
+###  改正后
+With the reform and opening-up over 40 years ago, the Chinese government attaches increasing importance to higher education, and higher education has entered a stage of steady 
+development. The total number of college students has reached 47 million, ranking first in the world. With the rapid development of China's economy, people's living standards are 
+improving steadily and an increasing number of people desire to receive higher education. The number of domestic universities and majors is rising. Meanwhile, enrollment numbers 
+are growing and teaching quality is improving steadily, creating opportunities for more young people to receive higher education.
+
+###  标准版
+Over the past 40-odd years of reform and opening-up, the Chinese government has attached growing importance to higher education, which has entered a phase of steady development. 
+The total number of college students stands at nearly 47 million, the largest in the world. As China's economy grows rapidly and people's living standards keep rising, more and more
+people aspire to pursue higher education. The country has seen a continuous rise in the number of universities and academic majors, along with increasing enrollment and improving 
+teaching quality, opening up access to higher education for more young people.
